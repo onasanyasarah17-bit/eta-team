@@ -57,14 +57,16 @@ Demo command checklist: [docs/demo-commands.md](docs/demo-commands.md).
 - Tests use fakes/mocks instead of real AWS resources
 
 ## Folder Structure
-
+```
 IAM-least-previlege-backend/
 ├── app/
 │   ├── routes/
 │   ├── services/
 │   ├── models/
 │   ├── templates/
-│   ├── static/css/style.css
+│   ├── static/
+│   │   └── css/
+│   │       └── style.css
 │   ├── utils/
 │   ├── __init__.py
 │   └── config.py
